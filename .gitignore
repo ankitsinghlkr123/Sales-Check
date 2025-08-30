@@ -1,0 +1,24 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build
+client/build/
+server/dist/
+
+# Env files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Logs
+logs
+*.log
+
+# IDE/editor
+.vscode/
+.idea/
+.DS_Store
